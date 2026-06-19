@@ -15,6 +15,7 @@
 ## Projects
 🔹 Student Performance Analysis
 🔹 Bank Marketing EDA
+   Titanic-EDA-Project
 
 ## Currently Learning
 🌱 Data Visualization

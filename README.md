@@ -2,15 +2,13 @@
 
 🎓 BS Economics Student
 📊 Python Data Analyst
-📈 Interested in Data Analytics and Machine Learning
+📈 Interested in Data Analytics
 
 ## Skills
 - Python
 - Pandas
 - NumPy
 - Matplotlib
-- SQL
-- Power BI
 
 ## Projects
 🔹 Student Performance Analysis

@@ -1,4 +1,4 @@
-# Hi, I'm Ghazanfar Abbas 👋
+# Hi, I'm Ghazanfar Abbas 
 
 🎓 BS Economics Student
 📊 Python Data Analyst
